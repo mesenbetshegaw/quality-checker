@@ -1,0 +1,20 @@
+name: quality-checker
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - --index-url https://download.pytorch.org/whl/cpu
+      - --extra-index-url https://pypi.org/simple
+      - "fastapi>=0.110,<1"
+      - "uvicorn[standard]>=0.29,<1"
+      - "psycopg[binary]>=3.2,<4"
+      - "numpy>=1.24,<3"
+      - "Pillow>=10,<13"
+      - "torch>=2.14,<2.15"
+      - "torchvision>=0.29.2,<0.30"
+      - "opencv-python-headless>=4.10,<5"
+      - "onnx>=1.16,<2"
+      - "onnxruntime>=1.22,<2"
+      - "jupyter>=1,<2"

@@ -1,0 +1,27 @@
+relative_path,reason
+train/counterfeit/100-all.jpg,multi-note collage
+train/counterfeit/200-10.jpg,multi-note collage
+train/counterfeit/200-all.jpg,multi-note collage
+train/counterfeit/50-all.jpg,multi-note collage
+train/counterfeit/50-all1.jpg,multi-note collage
+train/counterfeit/all forgid 2.jpg,multi-note collage
+train/counterfeit/all-1.jpg,multi-note collage
+train/counterfeit/all-forgid.jpg,multi-note collage
+train/counterfeit/200-16.jpg,screenshot includes a printed model verdict
+train/counterfeit/200-22.jpg,specimen note rather than a circulating note
+val/counterfeit/counterfeit/blanck-1.webp,blank image without a banknote
+val/counterfeit/counterfeit/blanck-2.webp,blank image without a banknote
+val/counterfeit/counterfeit/blanck3.webp,blank image without a banknote
+train/genuine/abay.jpg,landscape photo without a banknote
+train/genuine/ensgesh.jpg,landscape photo without a banknote
+train/genuine/gojjam.jpg,landscape photo without a banknote
+train/genuine/10-10.jpg,specimen note rather than a circulating note
+train/genuine/100-all.jpg,multi-note collage
+train/genuine/50-all.jpg,multi-note collage
+train/genuine/all.jpg,multi-note collage
+train/genuine/all-orginal2.jpg,multi-note collage
+train/genuine/bank-note.jpg,multi-note collage
+train/genuine/Ethiopia_NBE_100_birr_2020.00.00_B337as_PNLs_AA_0000000_f.jpg,official security-feature infographic with numbered overlays
+train/genuine/Ethiopia_NBE_10_birr_2020.00.00_B335as_PNLs_AA_0000000_f.jpg,official security-feature infographic with numbered overlays
+train/genuine/Ethiopia_NBE_200_birr_2020.00.00_B338as_PNLs_AA_1234567_f-1536x866.jpg,official security-feature infographic with numbered overlays
+train/genuine/Ethiopia_NBE_50_birr_2020.00.00_B336as_PNLs_AA_1234567_f.jpg,official security-feature infographic with numbered overlays

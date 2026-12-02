@@ -1,0 +1,69 @@
+Loading training and validation images from ml/data/processed/food...
+class_counts={'bad': 340, 'good': 340}
+class_weights={0: 1.0, 1: 1.0}
+Loading held-out test images...
+Building the MobileNetV2 classifier...
+Training for up to 30 epochs...
+Epoch 1/30
+43/43 - 41s - 956ms/step - accuracy: 0.5118 - loss: 0.7868 - val_accuracy: 0.6752 - val_loss: 0.6129
+Epoch 2/30
+43/43 - 29s - 665ms/step - accuracy: 0.5897 - loss: 0.7121 - val_accuracy: 0.7197 - val_loss: 0.5747
+Epoch 3/30
+43/43 - 29s - 670ms/step - accuracy: 0.6162 - loss: 0.6617 - val_accuracy: 0.7516 - val_loss: 0.5360
+Epoch 4/30
+43/43 - 26s - 608ms/step - accuracy: 0.6559 - loss: 0.6066 - val_accuracy: 0.7898 - val_loss: 0.5126
+Epoch 5/30
+43/43 - 28s - 640ms/step - accuracy: 0.6926 - loss: 0.5745 - val_accuracy: 0.8153 - val_loss: 0.4850
+Epoch 6/30
+43/43 - 27s - 623ms/step - accuracy: 0.7382 - loss: 0.5504 - val_accuracy: 0.8344 - val_loss: 0.4644
+Epoch 7/30
+43/43 - 28s - 650ms/step - accuracy: 0.7574 - loss: 0.5145 - val_accuracy: 0.8280 - val_loss: 0.4490
+Epoch 8/30
+43/43 - 28s - 641ms/step - accuracy: 0.8059 - loss: 0.4772 - val_accuracy: 0.8662 - val_loss: 0.4263
+Epoch 9/30
+43/43 - 39s - 914ms/step - accuracy: 0.7956 - loss: 0.4725 - val_accuracy: 0.8662 - val_loss: 0.4108
+Epoch 10/30
+43/43 - 34s - 784ms/step - accuracy: 0.8353 - loss: 0.4513 - val_accuracy: 0.8662 - val_loss: 0.4024
+Epoch 11/30
+43/43 - 28s - 663ms/step - accuracy: 0.8118 - loss: 0.4487 - val_accuracy: 0.8535 - val_loss: 0.3950
+Epoch 12/30
+43/43 - 28s - 654ms/step - accuracy: 0.8368 - loss: 0.4138 - val_accuracy: 0.8726 - val_loss: 0.3766
+Epoch 13/30
+43/43 - 28s - 644ms/step - accuracy: 0.8324 - loss: 0.4057 - val_accuracy: 0.8854 - val_loss: 0.3641
+Epoch 14/30
+43/43 - 26s - 602ms/step - accuracy: 0.8309 - loss: 0.4027 - val_accuracy: 0.9108 - val_loss: 0.3487
+Epoch 15/30
+43/43 - 29s - 673ms/step - accuracy: 0.8485 - loss: 0.3958 - val_accuracy: 0.8854 - val_loss: 0.3464
+Epoch 16/30
+43/43 - 32s - 750ms/step - accuracy: 0.8515 - loss: 0.3938 - val_accuracy: 0.9045 - val_loss: 0.3310
+Epoch 17/30
+43/43 - 28s - 655ms/step - accuracy: 0.8471 - loss: 0.3998 - val_accuracy: 0.8854 - val_loss: 0.3264
+Epoch 18/30
+43/43 - 27s - 636ms/step - accuracy: 0.8324 - loss: 0.3806 - val_accuracy: 0.8854 - val_loss: 0.3197
+Epoch 19/30
+43/43 - 27s - 627ms/step - accuracy: 0.8426 - loss: 0.3743 - val_accuracy: 0.8854 - val_loss: 0.3122
+Epoch 20/30
+43/43 - 30s - 697ms/step - accuracy: 0.8603 - loss: 0.3569 - val_accuracy: 0.8981 - val_loss: 0.3057
+Epoch 21/30
+43/43 - 31s - 729ms/step - accuracy: 0.8412 - loss: 0.3683 - val_accuracy: 0.9236 - val_loss: 0.2953
+Epoch 22/30
+43/43 - 25s - 581ms/step - accuracy: 0.8603 - loss: 0.3452 - val_accuracy: 0.8981 - val_loss: 0.2935
+Epoch 23/30
+43/43 - 29s - 666ms/step - accuracy: 0.8735 - loss: 0.3323 - val_accuracy: 0.9108 - val_loss: 0.2863
+Epoch 24/30
+43/43 - 28s - 644ms/step - accuracy: 0.8574 - loss: 0.3409 - val_accuracy: 0.9172 - val_loss: 0.2813
+Epoch 25/30
+43/43 - 29s - 665ms/step - accuracy: 0.8838 - loss: 0.3200 - val_accuracy: 0.9172 - val_loss: 0.2764
+Epoch 26/30
+43/43 - 28s - 643ms/step - accuracy: 0.8515 - loss: 0.3516 - val_accuracy: 0.9108 - val_loss: 0.2773
+Epoch 27/30
+43/43 - 29s - 674ms/step - accuracy: 0.8691 - loss: 0.3139 - val_accuracy: 0.9172 - val_loss: 0.2694
+Epoch 28/30
+43/43 - 26s - 609ms/step - accuracy: 0.8765 - loss: 0.3217 - val_accuracy: 0.9172 - val_loss: 0.2651
+Epoch 29/30
+43/43 - 25s - 573ms/step - accuracy: 0.8838 - loss: 0.3206 - val_accuracy: 0.9172 - val_loss: 0.2625
+Epoch 30/30
+43/43 - 24s - 553ms/step - accuracy: 0.8691 - loss: 0.3108 - val_accuracy: 0.9172 - val_loss: 0.2580
+Saving model to ml\exports\food_model_retrained.keras...
+Evaluating on the held-out test split...
+test_loss=0.3389 test_accuracy=0.8810

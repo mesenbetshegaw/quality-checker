@@ -1,0 +1,19 @@
+# Ignore raw and generated dataset folders while keeping the Birr curation list visible.
+ml/data/*
+!ml/data/birr_exclusions.csv
+
+# Ignore trained models (too big for GitHub)
+ml/exports/*.h5
+ml/exports/*.tflite
+
+# Python and notebook runtime artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Flutter generated files
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages

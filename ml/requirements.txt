@@ -1,0 +1,7 @@
+--index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://pypi.org/simple
+
+-r ../backend/requirements.txt
+onnx>=1.16,<2
+onnxruntime>=1.22,<2
+jupyter>=1,<2

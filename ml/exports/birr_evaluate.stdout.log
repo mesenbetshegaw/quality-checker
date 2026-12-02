@@ -1,0 +1,7 @@
+class_names=['counterfeit', 'genuine'] (output score is probability of genuine, threshold=0.500)
+confusion_matrix_rows=actual_cols=predicted
+[[0 7]
+ [6 8]]
+accuracy=0.3810
+counterfeit: support=7 mean_genuine_score=0.6768 precision=0.0000 recall=0.0000 f1=0.0000
+genuine: support=14 mean_genuine_score=0.5749 precision=0.5333 recall=0.5714 f1=0.5517
